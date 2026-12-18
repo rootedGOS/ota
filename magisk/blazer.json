@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/rootedGOS/ota/releases/download/2026121001/blazer-2026121001-25d8849-magisk-v31.1.zip",
-    "location_csig": "https://github.com/rootedGOS/ota/releases/download/2026121001/blazer-2026121001-25d8849-magisk-v31.1.zip.csig"
+    "location_ota": "https://github.com/rootedGOS/ota/releases/download/2026121601/blazer-2026121601-0dab3fe-magisk-v31.1.zip",
+    "location_csig": "https://github.com/rootedGOS/ota/releases/download/2026121601/blazer-2026121601-0dab3fe-magisk-v31.1.zip.csig"
   }
 }
